@@ -1,0 +1,14 @@
+# Uyoga Beta Testers - M-Pesa Testing
+# Format: Phone Number (254XXXXXXXXX) | Name | Location
+
+254711304108 | Maurice Njagi | Nakuru
+254726142510 | George Mulei | Kajiado
+254726028422 | Malika Gathoni | Nairobi
+254797962264 | Judith Anyango | Kisumu
+254728668818 | Abdul Iraki | Mombasa
+
+# Notes:
+# - All users have been confirmed for Week 3 M-Pesa testing
+# - Use these numbers for STK Push payment flow testing
+# - Each user will receive 50 KES free trial on first 2 premium purchases
+# - Track transaction IDs and screenshots for investor proof

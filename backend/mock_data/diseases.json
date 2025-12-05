@@ -1,0 +1,102 @@
+[
+  {
+    "disease_name": "Trichoderma (Green Mold)",
+    "description": "One of the most common contamination issues in mushroom farming. Green mold outcompetes mushroom mycelium for nutrients.",
+    "symptoms": "[\"Green or gray-green discoloration on substrate\", \"Musty smell\", \"Mold starts at edges or damaged areas\", \"Spreads quickly if not contained\"]",
+    "affected_mushroom_types": "button,oyster,shiitake",
+    "treatment": "[\"Remove and destroy affected batch immediately\", \"Do not use the same area until thoroughly cleaned\", \"No effective chemical treatment - prevention is key\"]",
+    "prevention": "[\"Use properly sterilized compost\", \"Maintain clean working area\", \"Minimize bag damage and punctures\", \"Use high-quality spawn from reputable sources\", \"Maintain correct humidity (not too wet)\"]",
+    "severity": "critical",
+    "common_in_counties": "Nairobi,Nakuru,Kiambu,Kisii"
+  },
+  {
+    "disease_name": "Bacterial Blotch (Pseudomonas)",
+    "description": "Bacterial disease that causes spots and lesions on mushroom caps, reducing market value.",
+    "symptoms": "[\"Small brown or black spots on mushroom caps\", \"Spots may have yellow halos\", \"Affected areas become soft and watery\", \"Spots grow larger over time\"]",
+    "affected_mushroom_types": "button,oyster",
+    "treatment": "[\"Remove affected mushrooms immediately\", \"Improve air circulation\", \"Reduce humidity in fruiting area\", \"Do not mist directly on mushrooms if possible\"]",
+    "prevention": "[\"Maintain humidity at 85-90% during fruiting (not higher)\", \"Ensure good air circulation\", \"Use clean water for misting\", \"Avoid wounding mushrooms during harvesting\", \"Space mushrooms adequately\"]",
+    "severity": "high",
+    "common_in_counties": "Mombasa,Kisii,Nakuru"
+  },
+  {
+    "disease_name": "Cobweb Mold (Cladobotryum)",
+    "description": "Fungal contamination that creates spider-web like growth on mushroom caps and surrounding areas.",
+    "symptoms": "[\"Fine, white web-like growth on compost and mushroom caps\", \"Gray-brown discoloration develops later\", \"Affected mushrooms become mushy\", \"Spreads rapidly in wet conditions\"]",
+    "affected_mushroom_types": "oyster,button",
+    "treatment": "[\"Immediately remove affected blocks\", \"Improve ventilation significantly\", \"Reduce misting frequency\"]",
+    "prevention": "[\"Maintain humidity at 80-90% maximum during fruiting\", \"Ensure excellent air circulation\", \"Keep temperature between 16-22°C\", \"Use clean tools and handles\", \"Avoid splashing water\"]",
+    "severity": "high",
+    "common_in_counties": "Kiambu,Nairobi"
+  },
+  {
+    "disease_name": "Dry Bubble (Verticillium)",
+    "description": "Fungal infection that causes mushrooms to become dry, hard, and unusable.",
+    "symptoms": "[\"Mushroom buttons become hard and brown before opening\", \"May appear distorted or malformed\", \"Mushroom doesn't expand properly\", \"Mycelium looks discolored\"]",
+    "affected_mushroom_types": "button,oyster",
+    "treatment": "[\"No effective treatment - prevention is essential\", \"Remove affected mushrooms\", \"Improve air circulation\", \"Lower humidity slightly\"]",
+    "prevention": "[\"Use quality spawn\", \"Maintain proper temperature (18-22°C for oyster)\", \"Ensure adequate fresh air exchange\", \"Avoid temperature fluctuations\", \"Keep humidity at proper levels (75-90%)\"]",
+    "severity": "high",
+    "common_in_counties": "Nakuru,Kisii,Kiambu"
+  },
+  {
+    "disease_name": "Moisture Stress/Improper Humidity",
+    "description": "Not a disease but a major issue - too much or too little moisture causes mushroom deformities.",
+    "symptoms": "[\"Mushrooms are small and underdeveloped\", \"Caps are pale and thin\", \"Mushrooms dry out quickly\", \"Poor fruiting - few mushrooms developing\"]",
+    "affected_mushroom_types": "button,oyster,shiitake",
+    "treatment": "[\"Increase misting frequency if too dry\", \"Reduce misting and improve ventilation if too wet\", \"Check humidity meter readings\"]",
+    "prevention": "[\"Maintain humidity at 80-90% during fruiting\", \"Mist 3-4 times daily\", \"Provide fresh air exchange\", \"Use humidity meter to monitor\", \"Ensure proper ventilation fans\"]",
+    "severity": "medium",
+    "common_in_counties": "Nairobi,Nakuru,Kiambu,Kisii,Mombasa"
+  },
+  {
+    "disease_name": "Temperature Stress",
+    "description": "Mushroom growth is highly temperature-dependent. Outside optimal ranges, mushrooms don't develop properly.",
+    "symptoms": "[\"Slow or stopped mycelium growth during colonization\", \"Poor fruiting body development\", \"Mushrooms are small and misshapen\", \"High contamination rates\"]",
+    "affected_mushroom_types": "button,oyster,shiitake",
+    "treatment": "[\"Adjust heating or cooling systems\", \"Relocate grow area if possible\", \"Use fans to improve air circulation\"]",
+    "prevention": "[\"Maintain 18-22°C for oyster (optimal 20°C)\", \"Keep 12-20°C for shiitake (cooler is better)\", \"Keep 12-16°C for button during colonization\", \"Monitor temperature daily\", \"Have backup heating/cooling ready\"]",
+    "severity": "high",
+    "common_in_counties": "Nakuru,Kiambu"
+  },
+  {
+    "disease_name": "Contam from Spawn",
+    "description": "Low-quality or contaminated spawn source causes widespread contamination issues.",
+    "symptoms": "[\"Green mold visible within 5-7 days of inoculation\", \"Multiple blocks contaminated at same rate\", \"Other contamination types appearing simultaneously\"]",
+    "affected_mushroom_types": "button,oyster,shiitake",
+    "treatment": "[\"Discard all contaminated compost\", \"Thoroughly clean facility\", \"Source new spawn from reputable supplier\"]",
+    "prevention": "[\"Buy spawn only from verified, reputable suppliers\", \"Test spawn on small batches first\", \"Check spawn freshness - use within 2-3 weeks of production\", \"Store spawn at 2-4°C\", \"Use certified spawn from universities or research centers\"]",
+    "severity": "critical",
+    "common_in_counties": "Nairobi,Nakuru,Kiambu,Kisii,Mombasa"
+  },
+  {
+    "disease_name": "Bacterial Blotch (Xanthomonas)",
+    "description": "Another bacterial infection similar to Pseudomonas but with different symptoms.",
+    "symptoms": "[\"Yellow-brown spots on mushroom caps\", \"Concentric ring patterns on spots\", \"Spots are firm initially, then become soft\", \"Affects mostly on cap undersides\"]",
+    "affected_mushroom_types": "oyster",
+    "treatment": "[\"Remove affected mushrooms immediately\", \"Improve ventilation\", \"Reduce humidity\", \"Increase spacing between mushrooms\"]",
+    "prevention": "[\"Use chlorinated water for misting\", \"Maintain good air circulation\", \"Don't overcrowd fruiting blocks\", \"Keep humidity 80-85% (not higher)\", \"Avoid water splashing between blocks\"]",
+    "severity": "medium",
+    "common_in_counties": "Mombasa,Kisii"
+  },
+  {
+    "disease_name": "Poor Pinning (Few Mushrooms Developing)",
+    "description": "This is not a disease but indicates environmental issues preventing proper fruiting.",
+    "symptoms": "[\"Very few or no mushroom pins forming\", \"Mushrooms that do form are small\", \"Slow fruiting progression\", \"Long delays between pinning and mature mushrooms\"]",
+    "affected_mushroom_types": "button,oyster,shiitake",
+    "treatment": "[\"Ensure casing is properly applied and moist\", \"Increase fresh air exchange\", \"Reduce temperature slightly (for oyster, try 16-18°C)\", \"Increase misting frequency\"]",
+    "prevention": "[\"Ensure complete colonization before casing\", \"Use sterile casing layer\", \"Maintain 75-90% humidity during fruiting\", \"Keep CO2 levels low (good air exchange)\", \"Ensure proper temperature range\", \"Don't crowd fruiting blocks\"]",
+    "severity": "medium",
+    "common_in_counties": "Nairobi,Kiambu,Nakuru"
+  },
+  {
+    "disease_name": "Mushroom Deformities/Twisted Caps",
+    "description": "Mushrooms develop twisted, malformed, or unusable caps due to environment or genetics.",
+    "symptoms": "[\"Caps twisted or distorted\", \"Mushroom stems are thick and short\", \"Caps fail to open properly\", \"Caps are unusually pale\"]",
+    "affected_mushroom_types": "oyster,button",
+    "treatment": "[\"Usually cannot salvage current batch\", \"Ensure better conditions for next cycle\"]",
+    "prevention": "[\"Maintain consistent temperature during fruiting\", \"Ensure adequate air exchange (high CO2 causes twisted stems)\", \"Provide proper lighting (12hr light/dark ideal)\", \"Avoid physical damage to developing mushrooms\", \"Ensure casing layer is even\"]",
+    "severity": "low",
+    "common_in_counties": "Nairobi,Kiambu,Nakuru,Kisii"
+  }
+]

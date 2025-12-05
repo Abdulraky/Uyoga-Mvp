@@ -1,0 +1,254 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  animation: slideIn 0.3s ease;
+  position: relative;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+  padding: 0.5rem;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.modal-close:hover {
+  background: #f0f0f0;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, #0E4C36 0%, #5EBB5E 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+}
+
+.modal-header h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.modal-header p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+.video-preview {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.video-preview h3 {
+  margin: 0 0 0.5rem 0;
+  color: #0E4C36;
+  font-size: 1.1rem;
+}
+
+.preview-desc {
+  margin: 0 0 1rem 0;
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.price-tag {
+  background: #0E4C36;
+  color: white;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.payment-form {
+  padding: 1.5rem;
+}
+
+.payment-form label {
+  display: block;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.phone-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+.phone-input-group:focus-within {
+  border-color: #0E4C36;
+}
+
+.phone-input-group.input-error {
+  border-color: #d32f2f;
+}
+
+.phone-input-group .prefix {
+  padding: 0 1rem;
+  font-size: 1.2rem;
+  user-select: none;
+}
+
+.phone-input-group input {
+  flex: 1;
+  border: none;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+.phone-input-group input::placeholder {
+  color: #aaa;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 0.85rem;
+  margin: -0.8rem 0 1rem 0;
+  padding-left: 0.5rem;
+}
+
+.info-box {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.info-box p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #1565c0;
+  line-height: 1.5;
+}
+
+.payment-details {
+  background: #f5f5f5;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.detail-row:not(:last-child) {
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 0.5rem;
+}
+
+.detail-value {
+  font-weight: 600;
+  color: #0E4C36;
+}
+
+.proceed-button {
+  width: 100%;
+  background: linear-gradient(135deg, #0E4C36 0%, #5EBB5E 100%);
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 1rem;
+}
+
+.proceed-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(14, 76, 54, 0.3);
+}
+
+.proceed-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.proceed-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.disclaimer {
+  font-size: 0.8rem;
+  color: #999;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .modal-content {
+    max-width: 95%;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal-header {
+    padding: 1.5rem 1rem;
+  }
+
+  .payment-form {
+    padding: 1rem;
+  }
+}

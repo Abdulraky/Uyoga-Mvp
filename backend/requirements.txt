@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+python-dotenv
+requests
+aiofiles
+passlib[bcrypt]
+PyJWT
+email-validator
+twilio

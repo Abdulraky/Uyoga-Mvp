@@ -1,0 +1,137 @@
+[
+  {
+    "week": "Week 1 Nov 2025",
+    "county": "Nairobi",
+    "button_kg": 350,
+    "oyster_kg": 280,
+    "shiitake_kg": 450,
+    "demand": "high",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 1 Nov 2025",
+    "county": "Nakuru",
+    "button_kg": 330,
+    "oyster_kg": 265,
+    "shiitake_kg": 420,
+    "demand": "medium",
+    "trend": "increasing"
+  },
+  {
+    "week": "Week 1 Nov 2025",
+    "county": "Kiambu",
+    "button_kg": 360,
+    "oyster_kg": 290,
+    "shiitake_kg": 460,
+    "demand": "high",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 1 Nov 2025",
+    "county": "Kisii",
+    "button_kg": 310,
+    "oyster_kg": 250,
+    "shiitake_kg": 400,
+    "demand": "medium",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 1 Nov 2025",
+    "county": "Mombasa",
+    "button_kg": 340,
+    "oyster_kg": 275,
+    "shiitake_kg": 435,
+    "demand": "high",
+    "trend": "increasing"
+  },
+  {
+    "week": "Week 2 Nov 2025",
+    "county": "Nairobi",
+    "button_kg": 365,
+    "oyster_kg": 295,
+    "shiitake_kg": 470,
+    "demand": "high",
+    "trend": "increasing"
+  },
+  {
+    "week": "Week 2 Nov 2025",
+    "county": "Nakuru",
+    "button_kg": 340,
+    "oyster_kg": 275,
+    "shiitake_kg": 430,
+    "demand": "medium-high",
+    "trend": "increasing"
+  },
+  {
+    "week": "Week 2 Nov 2025",
+    "county": "Kiambu",
+    "button_kg": 375,
+    "oyster_kg": 305,
+    "shiitake_kg": 480,
+    "demand": "high",
+    "trend": "increasing"
+  },
+  {
+    "week": "Week 2 Nov 2025",
+    "county": "Kisii",
+    "button_kg": 320,
+    "oyster_kg": 260,
+    "shiitake_kg": 410,
+    "demand": "medium",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 2 Nov 2025",
+    "county": "Mombasa",
+    "button_kg": 355,
+    "oyster_kg": 285,
+    "shiitake_kg": 450,
+    "demand": "high",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 3 Nov 2025",
+    "county": "Nairobi",
+    "button_kg": 360,
+    "oyster_kg": 290,
+    "shiitake_kg": 460,
+    "demand": "high",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 3 Nov 2025",
+    "county": "Nakuru",
+    "button_kg": 345,
+    "oyster_kg": 280,
+    "shiitake_kg": 435,
+    "demand": "medium-high",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 3 Nov 2025",
+    "county": "Kiambu",
+    "button_kg": 370,
+    "oyster_kg": 300,
+    "shiitake_kg": 470,
+    "demand": "high",
+    "trend": "stable"
+  },
+  {
+    "week": "Week 3 Nov 2025",
+    "county": "Kisii",
+    "button_kg": 325,
+    "oyster_kg": 265,
+    "shiitake_kg": 415,
+    "demand": "medium",
+    "trend": "increasing"
+  },
+  {
+    "week": "Week 3 Nov 2025",
+    "county": "Mombasa",
+    "button_kg": 350,
+    "oyster_kg": 280,
+    "shiitake_kg": 445,
+    "demand": "high",
+    "trend": "stable"
+  }
+]

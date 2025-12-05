@@ -1,0 +1,67 @@
+[
+  {
+    "mushroom_type": "oyster",
+    "stage": "composting",
+    "title": "Preparing Compost for Oyster Mushrooms",
+    "description": "This is the first stage where you prepare the substrate (compost) that will support your oyster mushroom spawn.",
+    "instructions": "[\"Gather materials: straw or wood shavings, water, and optional supplements like bran\", \"Mix straw with water until fully saturated (should squeeze out water when compressed)\", \"Heat-treat the mixture to 82°C for 1 hour to sterilize\", \"Cool the compost to room temperature before use\", \"Store in clean, covered containers until ready for spawn inoculation\"]",
+    "temperature_range": "15-25",
+    "humidity_range": "70-80",
+    "duration_days": 7,
+    "common_issues": "[\"Contamination (green or black mold): Ensure proper heat treatment and sterile handling\", \"Too wet: Squeeze out excess water during mixing\", \"Bad smell: May indicate anaerobic conditions - improve aeration\"]",
+    "tips": "Always wear gloves and mask when handling raw compost to avoid inhaling mold spores. Use straw from a reputable source to minimize contamination risk.",
+    "media_url": null
+  },
+  {
+    "mushroom_type": "oyster",
+    "stage": "spawn_running",
+    "title": "Spawn Running (Incubation)",
+    "description": "The spawn (mushroom seeds) colonizes the prepared compost during this 10-14 day period.",
+    "instructions": "[\"Mix oyster spawn (10-15% by weight) with cooled compost thoroughly\", \"Pack mixture into bags with 1-2 small holes for air exchange\", \"Keep in a dark area at 18-22°C with 60-70% humidity\", \"Monitor for white mycelium growth - should see growth within 3-5 days\", \"Do not disturb bags during this period\", \"Full colonization indicated by white coating throughout the compost\"]",
+    "temperature_range": "18-22",
+    "humidity_range": "60-70",
+    "duration_days": 14,
+    "common_issues": "[\"Slow colonization: Check temperature is in range and spawn quality is good\", \"Contamination during colonization: Ensure holes don't allow contaminant entry\", \"Not seeing any growth after 5 days: Spawn may be dead - replace with fresh spawn\"]",
+    "tips": "Keep the spawn-compost mixture in the dark. Don't open bags unnecessarily. The white mycelium will work faster at consistent temperatures.",
+    "media_url": null
+  },
+  {
+    "mushroom_type": "oyster",
+    "stage": "casing",
+    "title": "Casing Layer Application",
+    "description": "A thin layer of casing soil is added to trigger the fruiting process.",
+    "instructions": "[\"Prepare casing mix: peat moss and lime (9:1 ratio) or coconut coir and lime\", \"Sterilize casing by boiling for 1 hour or baking at 80°C for 30 minutes\", \"Cool casing to room temperature\", \"Spread 1-2 cm layer evenly over colonized substrate\", \"Mist lightly to wet the casing (not the compost underneath)\"]",
+    "temperature_range": "18-22",
+    "humidity_range": "75-85",
+    "duration_days": 3,
+    "common_issues": "[\"Casing too thick: Results in poor pinning - use 1-2 cm only\", \"Casing too dry: Mist regularly to maintain moisture\", \"Compost pushing through casing: May indicate too much pressure - loosen bags slightly\"]",
+    "tips": "Always sterilize the casing layer to prevent contamination at this critical stage. Lime helps regulate pH and prevents acidic conditions.",
+    "media_url": null
+  },
+  {
+    "mushroom_type": "button",
+    "stage": "composting",
+    "title": "Preparing Compost for Button Mushrooms",
+    "description": "Button mushrooms require specially prepared compost with specific nutrients.",
+    "instructions": "[\"Gather: horse manure, straw, gypsum, and chalk\", \"Mix horse manure with straw in ratio 80:20\", \"Add 2% gypsum and 1% chalk to the mixture\", \"Wet thoroughly and cover for 3 days for initial fermentation\", \"Turn mixture daily for 3 more days\", \"Steam-treat at 65°C for 1 hour for button mushrooms\", \"Cool completely before inoculation\"]",
+    "temperature_range": "12-20",
+    "humidity_range": "65-75",
+    "duration_days": 10,
+    "common_issues": "[\"Poor smell: Normal fermentation - if smells like ammonia, add straw\", \"Too wet: Improve drainage and turning\", \"Contamination: Ensure proper steaming temperature\"]",
+    "tips": "Button mushrooms prefer cooler temperatures and specific compost composition. Quality compost is critical for good yields.",
+    "media_url": null
+  },
+  {
+    "mushroom_type": "shiitake",
+    "stage": "spawn_running",
+    "title": "Shiitake Spawn Colonization",
+    "description": "Shiitake spawn colonization requires patience - this stage can take 3-6 months.",
+    "instructions": "[\"Use hardwood sawdust (oak, beech preferred) mixed with spawn (15% by weight)\", \"Pack firmly into bags or logs\", \"Maintain temperature at 15-20°C (shiitake prefers cooler temps)\", \"Humidity should be 60-70%\", \"Keep in shade - light can slow colonization\", \"Colonization complete when entire log/bag is white with mycelium\"]",
+    "temperature_range": "15-20",
+    "humidity_range": "60-70",
+    "duration_days": 120,
+    "common_issues": "[\"Very slow colonization: Shiitake is slow - be patient, 3-6 months is normal\", \"Contamination: Use only high-quality hardwood\", \"Green mold: Indicates too much moisture - reduce humidity\"]",
+    "tips": "Shiitake requires hardwood, not softwood. Oak and beech are best. The longer colonization period is normal and produces higher quality mushrooms.",
+    "media_url": null
+  }
+]
